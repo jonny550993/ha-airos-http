@@ -16,10 +16,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Build integration ZIP
         run: |
-          mkdir -p dist/airos_xs2
-          cp -r custom_components/airos_xs2/. dist/airos_xs2/
+          mkdir -p dist/airos_xs2_http
+          cp -r custom_components/airos_xs2_http/. dist/airos_xs2_http/
           cd dist
-          zip -r ../airos-http.zip airos_xs2
+          zip -r ../airos-http.zip airos_xs2_http
           cd ..
           sha256sum airos-http.zip > airos-http.zip.sha256
       - name: Upload ZIP and checksum to release
